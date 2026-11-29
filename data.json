@@ -12351,7 +12351,7 @@
       "exerciseMinutes": 65,
       "activeCalories": 5058,
       "walkingHR": 106,
-      "walkingSpeed": 4.53,
+      "walkingSpeed": 4.52,
       "respiratoryRate": 17.902439024390244,
       "vo2maxApple": 41.79,
       "source": "apple_health"
@@ -12379,7 +12379,7 @@
       "source": "apple_health"
     }
   ],
-  "healthLastSync": "2026-11-29T03:41:29.301Z",
+  "healthLastSync": "2026-11-29T06:05:48.040Z",
   "bodyMetrics": [
     {
       "date": "2026-06-10",
