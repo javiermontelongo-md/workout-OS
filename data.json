@@ -3829,6 +3829,22 @@
       "weightedAvgWatts": null,
       "source": "strava",
       "runType": "intervals"
+    },
+    {
+      "date": "2026-12-05",
+      "stravaId": 21240256973,
+      "name": "Carrera de mañana",
+      "type": "run",
+      "distance": 0.84,
+      "duration": 351,
+      "pace": 416,
+      "elevationGain": 75,
+      "heartRateAvg": 105.2,
+      "heartRateMax": 145,
+      "averageWatts": null,
+      "weightedAvgWatts": null,
+      "source": "strava",
+      "runType": "easy"
     }
   ],
   "runBaseline": {
@@ -3857,7 +3873,7 @@
     "distance": 4,
     "avgHR": 165
   },
-  "stravaLastSync": "2026-12-05T14:01:24.326Z",
+  "stravaLastSync": "2026-12-05T22:10:18.552Z",
   "runPrescriptions": {
     "2026-05-26": {
       "recommendedType": "quality",
