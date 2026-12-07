@@ -12550,8 +12550,8 @@
     },
     {
       "date": "2026-12-06",
-      "restingHR": 67,
-      "hrv": 44.861171497063886,
+      "restingHR": 66,
+      "hrv": 44.88103049466664,
       "wristTemp": -34.73,
       "sleepHours": 7.3,
       "sleepDeep": 1.3923267152574328,
@@ -12561,9 +12561,9 @@
       "sleepOnset": "09:35",
       "wakeTime": "17:00",
       "sleepMidpoint": 13.29,
-      "steps": 4866,
-      "exerciseMinutes": 26,
-      "activeCalories": 2735,
+      "steps": 5248,
+      "exerciseMinutes": 28,
+      "activeCalories": 2962,
       "walkingHR": 104,
       "walkingSpeed": 4.94,
       "respiratoryRate": 17.75581395348837,
@@ -12593,7 +12593,7 @@
       "source": "apple_health"
     }
   ],
-  "healthLastSync": "2026-12-07T09:13:50.100Z",
+  "healthLastSync": "2026-12-07T15:03:12.981Z",
   "bodyMetrics": [
     {
       "date": "2026-06-10",
