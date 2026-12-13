@@ -3845,6 +3845,22 @@
       "weightedAvgWatts": null,
       "source": "strava",
       "runType": "easy"
+    },
+    {
+      "date": "2026-12-12",
+      "stravaId": 21326089942,
+      "name": "Torsades de Pointes Bonita",
+      "type": "ride",
+      "distance": 23.07,
+      "duration": 6947,
+      "pace": null,
+      "elevationGain": 1923,
+      "heartRateAvg": 165.8,
+      "heartRateMax": 199,
+      "averageWatts": 178.9,
+      "weightedAvgWatts": 204,
+      "source": "strava",
+      "runType": "cycling"
     }
   ],
   "runBaseline": {
@@ -3873,7 +3889,7 @@
     "distance": 4,
     "avgHR": 165
   },
-  "stravaLastSync": "2026-12-12T21:40:47.813Z",
+  "stravaLastSync": "2026-12-13T09:27:39.043Z",
   "runPrescriptions": {
     "2026-05-26": {
       "recommendedType": "quality",
