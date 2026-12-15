@@ -12722,7 +12722,7 @@
       "date": "2026-12-13",
       "restingHR": 61,
       "hrv": 47.18890588778339,
-      "wristTemp": -34.4,
+      "wristTemp": -35.09,
       "sleepHours": 4.6,
       "sleepDeep": 0.7625552670823204,
       "sleepREM": 0.6548005852765507,
@@ -12763,7 +12763,7 @@
       "source": "apple_health"
     }
   ],
-  "healthLastSync": "2026-12-15T00:38:03.211Z",
+  "healthLastSync": "2026-12-15T00:38:20.358Z",
   "bodyMetrics": [
     {
       "date": "2026-06-10",
