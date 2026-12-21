@@ -12925,9 +12925,31 @@
       "respiratoryRate": 17.846153846153847,
       "vo2maxApple": null,
       "source": "apple_health"
+    },
+    {
+      "date": "2026-12-21",
+      "restingHR": 61,
+      "hrv": 51.88888999875268,
+      "wristTemp": -34.42,
+      "sleepHours": null,
+      "sleepDeep": null,
+      "sleepREM": null,
+      "sleepLight": null,
+      "sleepAwake": null,
+      "sleepOnset": null,
+      "wakeTime": null,
+      "sleepMidpoint": null,
+      "steps": 3,
+      "exerciseMinutes": 1,
+      "activeCalories": 90,
+      "walkingHR": null,
+      "walkingSpeed": null,
+      "respiratoryRate": null,
+      "vo2maxApple": null,
+      "source": "apple_health"
     }
   ],
-  "healthLastSync": "2026-12-21T18:32:04.091Z",
+  "healthLastSync": "2026-12-21T18:40:06.533Z",
   "bodyMetrics": [
     {
       "date": "2026-06-10",
