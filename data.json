@@ -3957,6 +3957,22 @@
       "weightedAvgWatts": null,
       "source": "strava",
       "runType": "easy"
+    },
+    {
+      "date": "2026-12-25",
+      "stravaId": 21468003423,
+      "name": "Carrera de tarde",
+      "type": "run",
+      "distance": 2,
+      "duration": 1284,
+      "pace": 640,
+      "elevationGain": 69,
+      "heartRateAvg": 174.6,
+      "heartRateMax": 187,
+      "averageWatts": null,
+      "weightedAvgWatts": null,
+      "source": "strava",
+      "runType": "intervals"
     }
   ],
   "runBaseline": {
@@ -3985,7 +4001,7 @@
     "distance": 4,
     "avgHR": 165
   },
-  "stravaLastSync": "2026-12-25T23:42:59.759Z",
+  "stravaLastSync": "2026-12-26T04:50:39.450Z",
   "runPrescriptions": {
     "2026-05-26": {
       "recommendedType": "quality",
