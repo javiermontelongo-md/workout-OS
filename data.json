@@ -4005,6 +4005,22 @@
       "weightedAvgWatts": null,
       "source": "strava",
       "runType": "tempo"
+    },
+    {
+      "date": "2026-12-31",
+      "stravaId": 21539516739,
+      "name": "Last run of the year",
+      "type": "run",
+      "distance": 4.01,
+      "duration": 2520,
+      "pace": 628,
+      "elevationGain": 157,
+      "heartRateAvg": 168.6,
+      "heartRateMax": 181,
+      "averageWatts": null,
+      "weightedAvgWatts": null,
+      "source": "strava",
+      "runType": "intervals"
     }
   ],
   "runBaseline": {
@@ -4033,7 +4049,7 @@
     "distance": 4,
     "avgHR": 165
   },
-  "stravaLastSync": "2026-12-31T18:26:13.408Z",
+  "stravaLastSync": "2027-01-01T00:01:01.114Z",
   "runPrescriptions": {
     "2026-05-26": {
       "recommendedType": "quality",
