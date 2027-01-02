@@ -13309,17 +13309,17 @@
       "sleepOnset": "01:59",
       "wakeTime": "07:26",
       "sleepMidpoint": 4.71,
-      "steps": 7249,
+      "steps": 8228,
       "exerciseMinutes": 4,
       "activeCalories": 2038,
       "walkingHR": 92,
-      "walkingSpeed": 4.12,
+      "walkingSpeed": 4.04,
       "respiratoryRate": 18.66,
       "vo2maxApple": null,
       "source": "apple_health"
     }
   ],
-  "healthLastSync": "2027-01-02T04:04:30.692Z",
+  "healthLastSync": "2027-01-02T04:04:39.638Z",
   "bodyMetrics": [
     {
       "date": "2026-06-10",
